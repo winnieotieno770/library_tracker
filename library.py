@@ -74,3 +74,11 @@ class Book():
 
         self.id = CURSOR.lastrowid
         type(self).all[self.id] = self
+
+    class Member():
+        def __init__(self, name,email):
+            self.name = name
+            self.email = email
+
+        def __repr__(self):
+            return f"Member's name {self.name} Email: {self.email}"
